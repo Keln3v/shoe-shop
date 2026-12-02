@@ -10,3 +10,5 @@ config.ini
 .env
 *.log
 backups/
+*.zip
+ShoeStore-release/
